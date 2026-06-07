@@ -29,7 +29,9 @@ id,date,hours,minutes,temperatureC,humidityporc,temperatureC2,humidityporc2
 533048,2026-05-01,20,1,24.8,62,22.2,63
 533049,2026-05-01,20,2,24.8,62,22.2,63
 ```
-
+# DRIVERS ESP32
+The drivers for working with the ESP32 can be downloaded from the following page [SILICON LABS CP210x USB to UART Bridge VCP Drivers](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads)
+Select if windows **CP210x Windows Drivers**
 
 ### 📄 License
 
